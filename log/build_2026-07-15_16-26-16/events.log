@@ -1,0 +1,40 @@
+[0.000000] (-) TimerEvent: {}
+[0.000159] (devotics_basic) JobQueued: {'identifier': 'devotics_basic', 'dependencies': OrderedDict()}
+[0.000397] (devotics_basic) JobStarted: {'identifier': 'devotics_basic'}
+[0.098839] (-) TimerEvent: {}
+[0.199236] (-) TimerEvent: {}
+[0.299780] (-) TimerEvent: {}
+[0.400117] (-) TimerEvent: {}
+[0.501050] (-) TimerEvent: {}
+[0.562051] (devotics_basic) Command: {'cmd': ['/usr/bin/python3', '-W', 'ignore:setup.py install is deprecated', '-W', 'ignore:easy_install command is deprecated', 'setup.py', 'egg_info', '--egg-base', '../../build/devotics_basic', 'build', '--build-base', '/devotics_ws/build/devotics_basic/build', 'install', '--record', '/devotics_ws/build/devotics_basic/install.log', '--install-scripts', '$base/lib/devotics_basic', '--single-version-externally-managed', 'install_data'], 'cwd': '/devotics_ws/src/devotics_basic', 'env': {'HOSTNAME': 'febd3c3e5e18', 'SHLVL': '1', 'LD_LIBRARY_PATH': '/opt/ros/jazzy/lib/aarch64-linux-gnu:/opt/ros/jazzy/lib', 'HOME': '/root', 'OLDPWD': '/devotics_ws/src', 'ROS_PYTHON_VERSION': '3', 'COLCON_PREFIX_PATH': '/devotics_ws/install', 'ROS_DISTRO': 'jazzy', '_': '/usr/bin/colcon', 'ROS_VERSION': '2', 'TERM': 'xterm', 'PATH': '/opt/ros/jazzy/bin:/usr/local/sbin:/usr/local/bin:/usr/sbin:/usr/bin:/sbin:/bin', 'LANG': 'C.UTF-8', 'LS_COLORS': 'rs=0:di=01;34:ln=01;36:mh=00:pi=40;33:so=01;35:do=01;35:bd=40;33;01:cd=40;33;01:or=40;31;01:mi=00:su=37;41:sg=30;43:ca=00:tw=30;42:ow=34;42:st=37;44:ex=01;32:*.tar=01;31:*.tgz=01;31:*.arc=01;31:*.arj=01;31:*.taz=01;31:*.lha=01;31:*.lz4=01;31:*.lzh=01;31:*.lzma=01;31:*.tlz=01;31:*.txz=01;31:*.tzo=01;31:*.t7z=01;31:*.zip=01;31:*.z=01;31:*.dz=01;31:*.gz=01;31:*.lrz=01;31:*.lz=01;31:*.lzo=01;31:*.xz=01;31:*.zst=01;31:*.tzst=01;31:*.bz2=01;31:*.bz=01;31:*.tbz=01;31:*.tbz2=01;31:*.tz=01;31:*.deb=01;31:*.rpm=01;31:*.jar=01;31:*.war=01;31:*.ear=01;31:*.sar=01;31:*.rar=01;31:*.alz=01;31:*.ace=01;31:*.zoo=01;31:*.cpio=01;31:*.7z=01;31:*.rz=01;31:*.cab=01;31:*.wim=01;31:*.swm=01;31:*.dwm=01;31:*.esd=01;31:*.avif=01;35:*.jpg=01;35:*.jpeg=01;35:*.mjpg=01;35:*.mjpeg=01;35:*.gif=01;35:*.bmp=01;35:*.pbm=01;35:*.pgm=01;35:*.ppm=01;35:*.tga=01;35:*.xbm=01;35:*.xpm=01;35:*.tif=01;35:*.tiff=01;35:*.png=01;35:*.svg=01;35:*.svgz=01;35:*.mng=01;35:*.pcx=01;35:*.mov=01;35:*.mpg=01;35:*.mpeg=01;35:*.m2v=01;35:*.mkv=01;35:*.webm=01;35:*.webp=01;35:*.ogm=01;35:*.mp4=01;35:*.m4v=01;35:*.mp4v=01;35:*.vob=01;35:*.qt=01;35:*.nuv=01;35:*.wmv=01;35:*.asf=01;35:*.rm=01;35:*.rmvb=01;35:*.flc=01;35:*.avi=01;35:*.fli=01;35:*.flv=01;35:*.gl=01;35:*.dl=01;35:*.xcf=01;35:*.xwd=01;35:*.yuv=01;35:*.cgm=01;35:*.emf=01;35:*.ogv=01;35:*.ogx=01;35:*.aac=00;36:*.au=00;36:*.flac=00;36:*.m4a=00;36:*.mid=00;36:*.midi=00;36:*.mka=00;36:*.mp3=00;36:*.mpc=00;36:*.ogg=00;36:*.ra=00;36:*.wav=00;36:*.oga=00;36:*.opus=00;36:*.spx=00;36:*.xspf=00;36:*~=00;90:*#=00;90:*.bak=00;90:*.crdownload=00;90:*.dpkg-dist=00;90:*.dpkg-new=00;90:*.dpkg-old=00;90:*.dpkg-tmp=00;90:*.old=00;90:*.orig=00;90:*.part=00;90:*.rej=00;90:*.rpmnew=00;90:*.rpmorig=00;90:*.rpmsave=00;90:*.swp=00;90:*.tmp=00;90:*.ucf-dist=00;90:*.ucf-new=00;90:*.ucf-old=00;90:', 'AMENT_PREFIX_PATH': '/devotics_ws/install/devotics_basic:/opt/ros/jazzy', 'ROS_AUTOMATIC_DISCOVERY_RANGE': 'SUBNET', 'PWD': '/devotics_ws/build/devotics_basic', 'LC_ALL': 'C.UTF-8', 'PYTHONPATH': '/devotics_ws/build/devotics_basic/prefix_override:/usr/lib/python3/dist-packages/colcon_core/task/python/colcon_distutils_commands:/devotics_ws/install/devotics_basic/lib/python3.12/site-packages:/devotics_ws/install/devotics_basic/lib/python3.12/site-packages:/opt/ros/jazzy/lib/python3.12/site-packages', 'COLCON': '1'}, 'shell': False}
+[0.604624] (-) TimerEvent: {}
+[0.706178] (-) TimerEvent: {}
+[0.768351] (devotics_basic) StdoutLine: {'line': b'running egg_info\n'}
+[0.778455] (devotics_basic) StdoutLine: {'line': b'writing ../../build/devotics_basic/devotics_basic.egg-info/PKG-INFO\n'}
+[0.781474] (devotics_basic) StdoutLine: {'line': b'writing dependency_links to ../../build/devotics_basic/devotics_basic.egg-info/dependency_links.txt\n'}
+[0.783574] (devotics_basic) StdoutLine: {'line': b'writing entry points to ../../build/devotics_basic/devotics_basic.egg-info/entry_points.txt\n'}
+[0.785650] (devotics_basic) StdoutLine: {'line': b'writing requirements to ../../build/devotics_basic/devotics_basic.egg-info/requires.txt\n'}
+[0.787083] (devotics_basic) StdoutLine: {'line': b'writing top-level names to ../../build/devotics_basic/devotics_basic.egg-info/top_level.txt\n'}
+[0.806482] (-) TimerEvent: {}
+[0.812714] (devotics_basic) StdoutLine: {'line': b"reading manifest file '../../build/devotics_basic/devotics_basic.egg-info/SOURCES.txt'\n"}
+[0.818052] (devotics_basic) StdoutLine: {'line': b"adding license file 'LICENSE'\n"}
+[0.818707] (devotics_basic) StdoutLine: {'line': b"writing manifest file '../../build/devotics_basic/devotics_basic.egg-info/SOURCES.txt'\n"}
+[0.820023] (devotics_basic) StdoutLine: {'line': b'running build\n'}
+[0.820608] (devotics_basic) StdoutLine: {'line': b'running build_py\n'}
+[0.822943] (devotics_basic) StdoutLine: {'line': b'copying devotics_basic/distance_publisher.py -> /devotics_ws/build/devotics_basic/build/lib/devotics_basic\n'}
+[0.829822] (devotics_basic) StdoutLine: {'line': b'running install\n'}
+[0.835940] (devotics_basic) StdoutLine: {'line': b'running install_lib\n'}
+[0.849375] (devotics_basic) StdoutLine: {'line': b'copying /devotics_ws/build/devotics_basic/build/lib/devotics_basic/distance_publisher.py -> /devotics_ws/install/devotics_basic/lib/python3.12/site-packages/devotics_basic\n'}
+[0.856767] (devotics_basic) StdoutLine: {'line': b'byte-compiling /devotics_ws/install/devotics_basic/lib/python3.12/site-packages/devotics_basic/distance_publisher.py to distance_publisher.cpython-312.pyc\n'}
+[0.861119] (devotics_basic) StdoutLine: {'line': b'running install_data\n'}
+[0.863453] (devotics_basic) StdoutLine: {'line': b'running install_egg_info\n'}
+[0.874257] (devotics_basic) StdoutLine: {'line': b"removing '/devotics_ws/install/devotics_basic/lib/python3.12/site-packages/devotics_basic-0.0.0-py3.12.egg-info' (and everything under it)\n"}
+[0.880117] (devotics_basic) StdoutLine: {'line': b'Copying ../../build/devotics_basic/devotics_basic.egg-info to /devotics_ws/install/devotics_basic/lib/python3.12/site-packages/devotics_basic-0.0.0-py3.12.egg-info\n'}
+[0.906614] (-) TimerEvent: {}
+[0.914941] (devotics_basic) StdoutLine: {'line': b'running install_scripts\n'}
+[0.996530] (devotics_basic) StdoutLine: {'line': b'Installing distance_publisher script to /devotics_ws/install/devotics_basic/lib/devotics_basic\n'}
+[1.000911] (devotics_basic) StdoutLine: {'line': b"writing list of installed files to '/devotics_ws/build/devotics_basic/install.log'\n"}
+[1.008021] (-) TimerEvent: {}
+[1.027234] (devotics_basic) CommandEnded: {'returncode': 0}
+[1.075316] (devotics_basic) JobEnded: {'identifier': 'devotics_basic', 'rc': 0}
+[1.078118] (-) EventReactorShutdown: {}

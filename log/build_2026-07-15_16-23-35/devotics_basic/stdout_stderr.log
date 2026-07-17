@@ -1,0 +1,39 @@
+running egg_info
+creating ../../build/devotics_basic/devotics_basic.egg-info
+writing ../../build/devotics_basic/devotics_basic.egg-info/PKG-INFO
+writing dependency_links to ../../build/devotics_basic/devotics_basic.egg-info/dependency_links.txt
+writing entry points to ../../build/devotics_basic/devotics_basic.egg-info/entry_points.txt
+writing requirements to ../../build/devotics_basic/devotics_basic.egg-info/requires.txt
+writing top-level names to ../../build/devotics_basic/devotics_basic.egg-info/top_level.txt
+writing manifest file '../../build/devotics_basic/devotics_basic.egg-info/SOURCES.txt'
+reading manifest file '../../build/devotics_basic/devotics_basic.egg-info/SOURCES.txt'
+adding license file 'LICENSE'
+writing manifest file '../../build/devotics_basic/devotics_basic.egg-info/SOURCES.txt'
+running build
+running build_py
+creating /devotics_ws/build/devotics_basic/build
+creating /devotics_ws/build/devotics_basic/build/lib
+creating /devotics_ws/build/devotics_basic/build/lib/devotics_basic
+copying devotics_basic/distance_subscriber.py -> /devotics_ws/build/devotics_basic/build/lib/devotics_basic
+copying devotics_basic/__init__.py -> /devotics_ws/build/devotics_basic/build/lib/devotics_basic
+copying devotics_basic/distance_publisher.py -> /devotics_ws/build/devotics_basic/build/lib/devotics_basic
+running install
+running install_lib
+creating /devotics_ws/install/devotics_basic/lib/python3.12/site-packages/devotics_basic
+copying /devotics_ws/build/devotics_basic/build/lib/devotics_basic/distance_subscriber.py -> /devotics_ws/install/devotics_basic/lib/python3.12/site-packages/devotics_basic
+copying /devotics_ws/build/devotics_basic/build/lib/devotics_basic/__init__.py -> /devotics_ws/install/devotics_basic/lib/python3.12/site-packages/devotics_basic
+copying /devotics_ws/build/devotics_basic/build/lib/devotics_basic/distance_publisher.py -> /devotics_ws/install/devotics_basic/lib/python3.12/site-packages/devotics_basic
+byte-compiling /devotics_ws/install/devotics_basic/lib/python3.12/site-packages/devotics_basic/distance_subscriber.py to distance_subscriber.cpython-312.pyc
+byte-compiling /devotics_ws/install/devotics_basic/lib/python3.12/site-packages/devotics_basic/__init__.py to __init__.cpython-312.pyc
+byte-compiling /devotics_ws/install/devotics_basic/lib/python3.12/site-packages/devotics_basic/distance_publisher.py to distance_publisher.cpython-312.pyc
+running install_data
+creating /devotics_ws/install/devotics_basic/share/ament_index
+creating /devotics_ws/install/devotics_basic/share/ament_index/resource_index
+creating /devotics_ws/install/devotics_basic/share/ament_index/resource_index/packages
+copying resource/devotics_basic -> /devotics_ws/install/devotics_basic/share/ament_index/resource_index/packages
+copying package.xml -> /devotics_ws/install/devotics_basic/share/devotics_basic
+running install_egg_info
+Copying ../../build/devotics_basic/devotics_basic.egg-info to /devotics_ws/install/devotics_basic/lib/python3.12/site-packages/devotics_basic-0.0.0-py3.12.egg-info
+running install_scripts
+Installing distance_publisher script to /devotics_ws/install/devotics_basic/lib/devotics_basic
+writing list of installed files to '/devotics_ws/build/devotics_basic/install.log'

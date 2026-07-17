@@ -1,0 +1,25 @@
+[0.574s] Invoking command in '/devotics_ws/src/devotics_basic': PYTHONPATH=/devotics_ws/build/devotics_basic/prefix_override:/usr/lib/python3/dist-packages/colcon_core/task/python/colcon_distutils_commands:/devotics_ws/install/devotics_basic/lib/python3.12/site-packages:${PYTHONPATH} /usr/bin/python3 -W ignore:setup.py install is deprecated -W ignore:easy_install command is deprecated setup.py egg_info --egg-base ../../build/devotics_basic build --build-base /devotics_ws/build/devotics_basic/build install --record /devotics_ws/build/devotics_basic/install.log --install-scripts $base/lib/devotics_basic --single-version-externally-managed install_data
+[0.768s] running egg_info
+[0.778s] writing ../../build/devotics_basic/devotics_basic.egg-info/PKG-INFO
+[0.781s] writing dependency_links to ../../build/devotics_basic/devotics_basic.egg-info/dependency_links.txt
+[0.784s] writing entry points to ../../build/devotics_basic/devotics_basic.egg-info/entry_points.txt
+[0.785s] writing requirements to ../../build/devotics_basic/devotics_basic.egg-info/requires.txt
+[0.787s] writing top-level names to ../../build/devotics_basic/devotics_basic.egg-info/top_level.txt
+[0.813s] reading manifest file '../../build/devotics_basic/devotics_basic.egg-info/SOURCES.txt'
+[0.818s] adding license file 'LICENSE'
+[0.819s] writing manifest file '../../build/devotics_basic/devotics_basic.egg-info/SOURCES.txt'
+[0.820s] running build
+[0.821s] running build_py
+[0.823s] copying devotics_basic/distance_publisher.py -> /devotics_ws/build/devotics_basic/build/lib/devotics_basic
+[0.830s] running install
+[0.836s] running install_lib
+[0.849s] copying /devotics_ws/build/devotics_basic/build/lib/devotics_basic/distance_publisher.py -> /devotics_ws/install/devotics_basic/lib/python3.12/site-packages/devotics_basic
+[0.857s] byte-compiling /devotics_ws/install/devotics_basic/lib/python3.12/site-packages/devotics_basic/distance_publisher.py to distance_publisher.cpython-312.pyc
+[0.861s] running install_data
+[0.863s] running install_egg_info
+[0.874s] removing '/devotics_ws/install/devotics_basic/lib/python3.12/site-packages/devotics_basic-0.0.0-py3.12.egg-info' (and everything under it)
+[0.880s] Copying ../../build/devotics_basic/devotics_basic.egg-info to /devotics_ws/install/devotics_basic/lib/python3.12/site-packages/devotics_basic-0.0.0-py3.12.egg-info
+[0.915s] running install_scripts
+[0.997s] Installing distance_publisher script to /devotics_ws/install/devotics_basic/lib/devotics_basic
+[1.001s] writing list of installed files to '/devotics_ws/build/devotics_basic/install.log'
+[1.028s] Invoked command in '/devotics_ws/src/devotics_basic' returned '0': PYTHONPATH=/devotics_ws/build/devotics_basic/prefix_override:/usr/lib/python3/dist-packages/colcon_core/task/python/colcon_distutils_commands:/devotics_ws/install/devotics_basic/lib/python3.12/site-packages:${PYTHONPATH} /usr/bin/python3 -W ignore:setup.py install is deprecated -W ignore:easy_install command is deprecated setup.py egg_info --egg-base ../../build/devotics_basic build --build-base /devotics_ws/build/devotics_basic/build install --record /devotics_ws/build/devotics_basic/install.log --install-scripts $base/lib/devotics_basic --single-version-externally-managed install_data

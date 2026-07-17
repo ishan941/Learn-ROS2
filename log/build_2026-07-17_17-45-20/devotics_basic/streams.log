@@ -1,0 +1,20 @@
+[0.846s] Invoking command in '/devotics_ws/build/devotics_basic': PYTHONPATH=/devotics_ws/build/devotics_basic/prefix_override:/usr/lib/python3/dist-packages/colcon_core/task/python/colcon_distutils_commands:/devotics_ws/install/devotics_basic/lib/python3.12/site-packages:${PYTHONPATH} /usr/bin/python3 -W ignore:setup.py install is deprecated -W ignore:easy_install command is deprecated setup.py develop --editable --build-directory /devotics_ws/build/devotics_basic/build --no-deps symlink_data --force
+[1.045s] running develop
+[1.136s] running egg_info
+[1.145s] writing devotics_basic.egg-info/PKG-INFO
+[1.148s] writing dependency_links to devotics_basic.egg-info/dependency_links.txt
+[1.150s] writing entry points to devotics_basic.egg-info/entry_points.txt
+[1.153s] writing requirements to devotics_basic.egg-info/requires.txt
+[1.155s] writing top-level names to devotics_basic.egg-info/top_level.txt
+[1.179s] reading manifest file 'devotics_basic.egg-info/SOURCES.txt'
+[1.188s] writing manifest file 'devotics_basic.egg-info/SOURCES.txt'
+[1.199s] running build_ext
+[1.202s] Creating /devotics_ws/install/devotics_basic/lib/python3.12/site-packages/devotics-basic.egg-link (link to .)
+[1.209s] Installing distance_publisher script to /devotics_ws/install/devotics_basic/lib/devotics_basic
+[1.213s] Installing distance_subscriber script to /devotics_ws/install/devotics_basic/lib/devotics_basic
+[1.218s] 
+[1.219s] Installed /devotics_ws/build/devotics_basic
+[1.220s] running symlink_data
+[1.221s] symbolically linking /devotics_ws/build/devotics_basic/resource/devotics_basic -> /devotics_ws/install/devotics_basic/share/ament_index/resource_index/packages
+[1.224s] symbolically linking /devotics_ws/build/devotics_basic/package.xml -> /devotics_ws/install/devotics_basic/share/devotics_basic
+[1.254s] Invoked command in '/devotics_ws/build/devotics_basic' returned '0': PYTHONPATH=/devotics_ws/build/devotics_basic/prefix_override:/usr/lib/python3/dist-packages/colcon_core/task/python/colcon_distutils_commands:/devotics_ws/install/devotics_basic/lib/python3.12/site-packages:${PYTHONPATH} /usr/bin/python3 -W ignore:setup.py install is deprecated -W ignore:easy_install command is deprecated setup.py develop --editable --build-directory /devotics_ws/build/devotics_basic/build --no-deps symlink_data --force
