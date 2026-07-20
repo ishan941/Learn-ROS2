@@ -1,0 +1,17 @@
+running develop
+running egg_info
+writing devotics_basic.egg-info/PKG-INFO
+writing dependency_links to devotics_basic.egg-info/dependency_links.txt
+writing entry points to devotics_basic.egg-info/entry_points.txt
+writing requirements to devotics_basic.egg-info/requires.txt
+writing top-level names to devotics_basic.egg-info/top_level.txt
+reading manifest file 'devotics_basic.egg-info/SOURCES.txt'
+writing manifest file 'devotics_basic.egg-info/SOURCES.txt'
+running build_ext
+Creating /devotics_ws/install/devotics_basic/lib/python3.12/site-packages/devotics-basic.egg-link (link to .)
+Installing distance_publisher script to /devotics_ws/install/devotics_basic/lib/devotics_basic
+Installing distance_subscriber script to /devotics_ws/install/devotics_basic/lib/devotics_basic
+Installing logger_subscriber script to /devotics_ws/install/devotics_basic/lib/devotics_basic
+
+Installed /devotics_ws/build/devotics_basic
+running symlink_data

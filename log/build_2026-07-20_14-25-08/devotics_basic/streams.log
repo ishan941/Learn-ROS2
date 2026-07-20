@@ -1,0 +1,19 @@
+[0.704s] Invoking command in '/devotics_ws/build/devotics_basic': PYTHONPATH=/devotics_ws/build/devotics_basic/prefix_override:/usr/lib/python3/dist-packages/colcon_core/task/python/colcon_distutils_commands:/devotics_ws/install/devotics_basic/lib/python3.12/site-packages:${PYTHONPATH} /usr/bin/python3 -W ignore:setup.py install is deprecated -W ignore:easy_install command is deprecated setup.py develop --editable --build-directory /devotics_ws/build/devotics_basic/build --no-deps symlink_data
+[0.872s] running develop
+[0.952s] running egg_info
+[0.957s] writing devotics_basic.egg-info/PKG-INFO
+[0.959s] writing dependency_links to devotics_basic.egg-info/dependency_links.txt
+[0.960s] writing entry points to devotics_basic.egg-info/entry_points.txt
+[0.962s] writing requirements to devotics_basic.egg-info/requires.txt
+[0.963s] writing top-level names to devotics_basic.egg-info/top_level.txt
+[0.979s] reading manifest file 'devotics_basic.egg-info/SOURCES.txt'
+[0.986s] writing manifest file 'devotics_basic.egg-info/SOURCES.txt'
+[0.993s] running build_ext
+[0.994s] Creating /devotics_ws/install/devotics_basic/lib/python3.12/site-packages/devotics-basic.egg-link (link to .)
+[1.005s] Installing distance_publisher script to /devotics_ws/install/devotics_basic/lib/devotics_basic
+[1.009s] Installing distance_subscriber script to /devotics_ws/install/devotics_basic/lib/devotics_basic
+[1.014s] Installing logger_subscriber script to /devotics_ws/install/devotics_basic/lib/devotics_basic
+[1.021s] 
+[1.021s] Installed /devotics_ws/build/devotics_basic
+[1.022s] running symlink_data
+[1.054s] Invoked command in '/devotics_ws/build/devotics_basic' returned '0': PYTHONPATH=/devotics_ws/build/devotics_basic/prefix_override:/usr/lib/python3/dist-packages/colcon_core/task/python/colcon_distutils_commands:/devotics_ws/install/devotics_basic/lib/python3.12/site-packages:${PYTHONPATH} /usr/bin/python3 -W ignore:setup.py install is deprecated -W ignore:easy_install command is deprecated setup.py develop --editable --build-directory /devotics_ws/build/devotics_basic/build --no-deps symlink_data

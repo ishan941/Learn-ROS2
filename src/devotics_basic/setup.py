@@ -26,6 +26,8 @@ setup(
     "console_scripts": [
         "distance_publisher = devotics_basic.distance_publisher:main",
         "distance_subscriber = devotics_basic.distance_subscriber:main",
+        "logger_subscriber = devotics_basic.logger_subscriber:main",
+        "safety_subscriber = devotics_basic.safety_subscriber:main",
     ],
 },
 )
