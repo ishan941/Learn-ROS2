@@ -4,17 +4,23 @@ import rclpy
 from rclpy.node import Node
 from std_msgs.msg import Float32
 
-
+#Create a new class
 class DistancePublisher(Node):
+# __init__ is a constructor method that runs automatically when we create the node object.
     def __init__(self) -> None:
+
+        #Super() is used to call the constructor of the parent class (Node) and initialize the node with a name.
         super().__init__("distance_publisher")
 
+#self ==> This
+#self.publisher ==> this.publisher
+#It saves the publisher object in the self.publisher attribute, so we can use it later to publish message.
         self.publisher = self.create_publisher(
             Float32,
             "/ultrasonic/distance",
             10,
         )
-
+#It creates a timer that calls the publish_distance method every 1 second (1.0 seconds).
         self.timer = self.create_timer(1.0, self.publish_distance)
 
         self.get_logger().info("Distance publisher started")

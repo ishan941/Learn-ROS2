@@ -28,6 +28,9 @@ setup(
         "distance_subscriber = devotics_basic.distance_subscriber:main",
         "logger_subscriber = devotics_basic.logger_subscriber:main",
         "safety_subscriber = devotics_basic.safety_subscriber:main",
+        "led_service_server = devotics_basic.led_service_server:main",
+        "display_subscriber = devotics_basic.display_subscriber:main",
+        "battery_publisher = devotics_basic.battery_publisher:main",
     ],
 },
 )

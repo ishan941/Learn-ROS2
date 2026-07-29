@@ -4,6 +4,3 @@ source;share/devotics_basic/hook/pythonpath.sh
 source;share/devotics_basic/hook/ament_prefix_path.ps1
 source;share/devotics_basic/hook/ament_prefix_path.dsv
 source;share/devotics_basic/hook/ament_prefix_path.sh
-source;../../build/devotics_basic/share/devotics_basic/hook/pythonpath_develop.ps1
-source;../../build/devotics_basic/share/devotics_basic/hook/pythonpath_develop.dsv
-source;../../build/devotics_basic/share/devotics_basic/hook/pythonpath_develop.sh
